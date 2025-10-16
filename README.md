@@ -6,11 +6,15 @@ Travail réalisé en groupe de 6 personnes avec :
 - Romain GINHOUX
 - Karima LACENE
 - Amani MEFTAH
-___
+
 ## Commandes pour lancer le jeu
 
 ### Compilation:
-```java -cp bin batailjavac -d bin/ batailleNavale/src/batailleNavale/* batailleNavale/src/mojavac -d bin/ batailleNavale/src/batailleNavale/* batailleNavale/src/module-info.java batailleNavale/src/org/eclipse/wb/swing/FocusTraversalOnArray.java```
+```
+java -cp bin batailjavac -d bin/ batailleNavale/src/batailleNavale/* batailleNavale/src/mojavac -d bin/ batailleNavale/src/batailleNavale/* batailleNavale/src/module-info.java batailleNavale/src/org/eclipse/wb/swing/FocusTraversalOnArray.java
+```
 
 ### Lancement du jeu:
-```java -cp bin batailleNavale.BatailleNavale```
+```
+java -cp bin batailleNavale.BatailleNavale
+```
